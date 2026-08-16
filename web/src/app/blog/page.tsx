@@ -6,7 +6,7 @@ import Badge from "@/components/ui/Badge";
 import Card from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "Blog & Tips Listrik — Samua Jasa",
+  title: "Blog & Tips Listrik",
   description:
     "Artikel seputar kelistrikan rumah di Manado: kisaran biaya jujur, tips memilih teknisi, penyebab listrik jeglek, dan panduan keamanan instalasi dari Samua Jasa.",
 };

@@ -10,7 +10,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import { budgetLabel } from "@/components/jobs/budget";
 
 export const metadata: Metadata = {
-  title: "Permintaan Jasa — Samua Jasa",
+  title: "Permintaan Jasa",
   description:
     "Lihat permintaan jasa yang sedang dibuka di Manado. Pasang kebutuhan Anda dan terima penawaran harga langsung dari teknisi terverifikasi.",
 };
