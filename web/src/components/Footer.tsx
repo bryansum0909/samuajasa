@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const LAYANAN = [
+  { href: "/jasainstalasilistrikmanado", label: "Layanan Kami: Instalasi Listrik & Solar Panel" },
   { href: "/jasa-listrik-manado", label: "Jasa Listrik Manado" },
   { href: "/jasa-instalasi-listrik-manado", label: "Instalasi Listrik Manado" },
   { href: "/teknisi-listrik-manado", label: "Teknisi Listrik Manado" },

@@ -9,6 +9,7 @@ import type { SessionUser } from "@/lib/types";
 import Button from "./ui/Button";
 
 const NAV_LINKS = [
+  { href: "/jasainstalasilistrikmanado", label: "Layanan Kami" },
   { href: "/services", label: "Cari Jasa" },
   { href: "/jobs", label: "Pasang Kebutuhan" },
   { href: "/darurat", label: "Darurat", accent: true },

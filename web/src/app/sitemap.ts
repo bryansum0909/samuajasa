@@ -21,6 +21,7 @@ const TECH_SLUGS = [
 /** Route statis publik (tanpa area privat /akun, /mitra, /admin). */
 const STATIC_ROUTES: { path: string; priority: number }[] = [
   { path: "", priority: 1 },
+  { path: "/jasainstalasilistrikmanado", priority: 1 },
   { path: "/cari", priority: 0.7 },
   { path: "/services", priority: 0.9 },
   { path: "/services/listrik", priority: 0.9 },
